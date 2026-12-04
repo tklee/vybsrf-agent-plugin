@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vybsrf": {
+      "type": "http",
+      "url": "https://vybsrf.com/mcp"
+    }
+  }
+}

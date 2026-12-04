@@ -1,0 +1,10 @@
+{
+  "name": "vybsrf",
+  "version": "1.0.0",
+  "description": "Mood boards for you and your agents: save visual references with a note on why, recall them in later sessions, and turn a board into a brief for image and video tools.",
+  "author": { "name": "VYBSRF, LLC", "email": "support@vybsrf.com" },
+  "homepage": "https://vybsrf.com/agents",
+  "repository": "https://github.com/tklee/vybsrf-agent-plugin",
+  "license": "MIT",
+  "keywords": ["mood board", "visual references", "pictures", "creative", "mcp"]
+}
